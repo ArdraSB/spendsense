@@ -1,0 +1,4 @@
+Folder	Main responsibility	Technology
+DB/	Defines database tables and connections	SQLAlchemy
+schemas/	Defines request/response data structures	Pydantic
+routers/	Defines API endpoints	FastAPI

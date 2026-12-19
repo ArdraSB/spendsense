@@ -1,0 +1,11 @@
+Transaction operations: Create, retrieve, update and delete income/expenses.
+
+Category operations: Create and retrieve categories; prevent deletion when transactions use them.
+
+Budget operations: Create, retrieve, update and deactivate budgets.
+
+Business logic: Calculate income, expenses, monthly totals and remaining budgets.
+
+Authentication: Login, user identity and authorization.
+
+AI integration: Let the AI retrieve actual financial summaries through approved backend functions.
